@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "friendwars",
+  "version": "${version}",
+  "name": "FriendWars",
+  "description": "Play BedWars (and modular mini-games) with friends across 16 custom themed arenas, full BedWars mechanics, custom HUD/shops, and per-team match configuration.",
+  "authors": [
+    "FriendWars Team"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.friendwars.FriendWarsMod"
+    ],
+    "client": [
+      "com.friendwars.client.FriendWarsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

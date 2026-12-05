@@ -1,0 +1,19 @@
+{
+  "item.friendwars.fireball": "BedWars Fireball",
+  "item.friendwars.bridge_egg": "Bridge Egg",
+  "item.friendwars.popup_tower": "Compact Pop-up Tower",
+  "item.friendwars.bedbug": "Bedbug (Silverfish)",
+  "item.friendwars.dream_defender": "Dream Defender (Iron Golem)",
+  "item.friendwars.magic_milk": "Magic Milk",
+  "item.friendwars.instant_tnt": "Instant TNT",
+  "item.friendwars.lobby_config": "Match Settings & Map Selector",
+  "item.friendwars.team_selector": "Team Selector",
+  "itemGroup.friendwars.items": "FriendWars",
+  "screen.friendwars.item_shop": "BedWars Item Shop",
+  "screen.friendwars.team_upgrades": "Team Upgrades & Traps",
+  "screen.friendwars.match_config": "FriendWars Match Configurator",
+  "hud.friendwars.title": "BEDWARS",
+  "hud.friendwars.kills": "Kills",
+  "hud.friendwars.final_kills": "Final Kills",
+  "hud.friendwars.beds": "Beds Broken"
+}

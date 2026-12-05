@@ -1,0 +1,19 @@
+{
+  "item.friendwars.fireball": "Ateş Topu",
+  "item.friendwars.bridge_egg": "Köprü Yumurtası",
+  "item.friendwars.popup_tower": "Hızlı Kule",
+  "item.friendwars.bedbug": "Yatak Böceği (Silverfish)",
+  "item.friendwars.dream_defender": "Rüya Muhafızı (Demir Golem)",
+  "item.friendwars.magic_milk": "Sihirli Süt",
+  "item.friendwars.instant_tnt": "Anlık TNT",
+  "item.friendwars.lobby_config": "Maç Ayarları & Harita Seçici",
+  "item.friendwars.team_selector": "Takım Seçici",
+  "itemGroup.friendwars.items": "FriendWars",
+  "screen.friendwars.item_shop": "BedWars Eşya Mağazası",
+  "screen.friendwars.team_upgrades": "Takım Geliştirmeleri & Tuzaklar",
+  "screen.friendwars.match_config": "FriendWars Maç Yapılandırması",
+  "hud.friendwars.title": "BEDWARS",
+  "hud.friendwars.kills": "Öldürme",
+  "hud.friendwars.final_kills": "Final Öldürme",
+  "hud.friendwars.beds": "Kırılan Yatak"
+}
